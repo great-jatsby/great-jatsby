@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Jayson0709
-- 👀 I’m interested in Cloud Computing and Database systems.
-- 🌱 I’m currently learning Spring Boot, Kubernetes, Big Data, MySQL, and Go.
+- 👀 I’m interested in `Cloud Computing`, `Database systems`, and `Super Intelligence`.
+- 🌱 I’m currently building Agent products.
 - 📫 How to reach me: Instagram username **jayson_de_mars**
 
 <!---
