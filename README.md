@@ -2,5 +2,4 @@
 - 👀 I’m interested in `Cloud Computing`, `Database systems`, and `Super Intelligence`.
 - 🌱 I’m currently building Agent products.
 - 📫 How to reach me:
-- Instagram username **jayson_de_mars**
-- X: @jayson_de_mars
+- Instagram & TikTok & X: **@jayson_de_mars**
